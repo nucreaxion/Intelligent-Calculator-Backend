@@ -14,7 +14,7 @@ pipeline {
     timeout(time: 30, unit: 'MINUTES')
   }
   environment {
-    AWS_REGION = 'us-east-1c'
+    AWS_REGION = 'us-east-1'
     ECR_REGISTRY = '610091585582.dkr.ecr.us-east-1.amazonaws.com'
     ECR_REPOSITORY = 'calculator/backend'
     PROD_HOST = 'ec2-54-160-227-217.compute-1.amazonaws.com'
